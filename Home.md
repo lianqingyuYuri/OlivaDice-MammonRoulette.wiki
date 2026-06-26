@@ -1,0 +1,1 @@
+OlivaDice 扩展插件，实现恶魔轮盘核心玩法。仿照 Buckshot Roulette，新增道具与多种模式，支持群内多人轮盘对决。
